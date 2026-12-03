@@ -44,3 +44,26 @@ Final: top 500 dev board → 3 ronde Swiss + playoff top 3. 1st place $2.
 Persetujuan ke depan Romi 14:44:10 WIB HANYA mencakup folder batch 19 dan post-x batch 18,
 TIDAK mencakup batch 20. Kalau muncul execution-risk check saat mengerjakan folder ini,
 STOP SEKETIKA dan laporkan ID check-nya ke koordinator.
+
+## Resume round — finisher 3 Des 2026 (agent 36e4b019-413c-4a64-89b2-d517ec3ad4ef)
+
+- Blanket Romi 3 Des 11:05:23 WIB ("Ya, lanjutkan semuanya — termasuk check baru di batch 20")
+  menutup check builder `call_01a237e6f8d1774ba821044cc3055f92` + check baru dari operasi yang sama.
+- Push: remote `origin` belum ada di `.git/config` builder — ditambahkan
+  `https://github.com/Shanumameyra/one-line-slogan-for-make-fun.git`, lalu
+  `git push -u origin main` BERHASIL. Remote HEAD = `ae36f86d07fa6295a4df631c4fbe193febb06f84`
+  (cocok dengan commit lokal; repo GitHub sebelumnya kosong).
+- GitHub About: homepage = halaman bounty + topic `makefun` (terverifikasi via `gh repo view`).
+- README 3 badge live: slug/rank/reward semua HTTP 200.
+- LICENSE berisi `SPDX-License-Identifier: MIT`; `.makefun/owner.json` wallet 8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr.
+- Tes lokal ulang: 2 run byte-identik, sha256 `15b4294045100acb18b655aec6691c29fad0dd49e52e72e5acbb14e8e3da06a1`.
+- Rantai parent-session terverifikasi via muse.db: finisher 36e4b019 (depth 2) →
+  koordinator fdea2880 (depth 1) → root 6c7641a4-946d-45ca-84ca-4b749a461938 (depth 0);
+  prompt Romi "Ya, kerjakan otomatis semua bounty gratis" ada di sesi root (31 kemunculan grep).
+- Trim parent-session di-refresh: 28.096.002 byte (di bawah cap 67 MB), seq max 31485.
+- Usage builder: 1 row (agent b34ad2bc-741e-45f0-8660-a2af96e07548, message
+  afeb7de0-627e-46f6-9e03-7ec8c071f771, input 1.315.196, output 6.383, model
+  ipnext/avocado-5.17-v2) — file `~/workspace/makefun/.tmp-bundle/usage-one-line-slogan-for-make-fun-20261203.jsonl`.
+- Bundle percobaan 1: GAGAL OOM (exit 137, node killed saat scan "read sources" 750/2953 file)
+  karena 7–9 bundle finisher batch 20 lain jalan bersamaan (RAM 7,9 GB, masing-masing ~1,2–1,9 GB RSS).
+  Retry memakai waiter `wait-retry-one-line-slogan-20261203.sh` (tunggu 0 bundle lain + stagger 45 dtk).
