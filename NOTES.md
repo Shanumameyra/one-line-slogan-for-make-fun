@@ -67,3 +67,13 @@ STOP SEKETIKA dan laporkan ID check-nya ke koordinator.
 - Bundle percobaan 1: GAGAL OOM (exit 137, node killed saat scan "read sources" 750/2953 file)
   karena 7–9 bundle finisher batch 20 lain jalan bersamaan (RAM 7,9 GB, masing-masing ~1,2–1,9 GB RSS).
   Retry memakai waiter `wait-retry-one-line-slogan-20261203.sh` (tunggu 0 bundle lain + stagger 45 dtk).
+
+- Bundle percobaan 2 (jendela sepi, 0 bundle node lain): EXIT 0 — transcripts.tar.gz
+  10.662.899 byte, sha256 `0018244d8131545f7b48cccb2a0bde35ee5423317401fbe11febcf86c986fdb6`.
+- Check lokal: LOLOS (EXIT 0) — 14 passed, 0 failed, 5 skipped; reproduces 95,0% (95/100, 0 pasted);
+  thinking_in_window 2677 timestamp; priced 1 usage row; revised main.py 2 pesan; license MIT.
+- SUBMITTED 3 Des 2026 11:57 WIB — HTTP 202, submission ID `01a23a43-e6ae-77c6-8b0e-cc33ea00de55`,
+  claim code `AF-ZW0W8-85XZS-DX8TN-08H7R`, commit `15f92e246497c091eab440b4af0d98a783d585bd`,
+  server_time 2026-12-03T04:57:38.211Z. Server checks MASIH BERJALAN saat submit
+  (stage submitted, 30 dtk wait habis — belum stage checked). Blind rounds 3, counts from
+  round 2 (cutoff ronde 2 3 Des 08:29:06Z). Register + tracker sudah diupdate.
